@@ -56,6 +56,14 @@ export default function App() {
     }
   }, [rbacError]);
 
+  // Auto-navigate to dashboard when user logs in (covers register → auto-login flow)
+  useEffect(() => {
+    if (user && viewMode === 'login') {
+      setViewMode('dashboard');
+    }
+  }, [user, viewMode]);
+
+
   // Function to sync with FastAPI backend
   const syncWithBackend = async (silent = true) => {
     if (!user) return;

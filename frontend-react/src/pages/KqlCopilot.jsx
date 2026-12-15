@@ -59,7 +59,7 @@ export default function KqlCopilot() {
             'X-Title': 'NetShield AI SOC'
           },
           body: JSON.stringify({
-            model: 'nvidia/nemotron-3-super-120b-a12b:free',
+            model: 'nvidia/nemotron-3-ultra-550b-a55b:free',
 
             messages: [
               {
